@@ -29,6 +29,9 @@ class OriginalSpaceKmeans : public Kmeans {
         virtual double pointCenterInnerProduct(int xndx, unsigned short cndx) const;
         virtual double centerCenterInnerProduct(unsigned short c1ndx, unsigned short c2ndx) const;
 
+        virtual double pointCenterDist2(int x1, unsigned short cndx) const;
+        virtual double centerCenterDist2(unsigned short c1, unsigned short c2) const;
+
         virtual Dataset const *getCenters() const { return centers; }
 
     protected:
